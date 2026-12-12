@@ -11,6 +11,6 @@ PyMuPDF>=2.1
 pdfplumber>=0.11.10
 pytesseract>=0.3.13
 Pillow>=13.0.0
-httpx>=0.28.1
+httpx>=0.29.0
 python-magic>=0.4.27
 drf-spectacular>=0.30.0
